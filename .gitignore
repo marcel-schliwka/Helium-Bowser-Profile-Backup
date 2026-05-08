@@ -1,0 +1,22 @@
+# PyInstaller build artefakte
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec.bak
+
+# Backup-Archive (werden vom Skript selbst erzeugt)
+helium-backup_*.tar.gz
+helium-backup_*.tar.gz.sha256
+
+# Kompilierte Binärdateien (plattformspezifisch, nicht ins Repo)
+helium-backup
+helium-backup.exe
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
