@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import ast, sys; ast.parse\\(open\\('helium-backup.py'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
+      "Bash(python3 -m py_compile helium-backup.py)",
+      "Bash(python3 -m pyinstaller --version)",
+      "Bash(pip3 show *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -m PyInstaller --version)",
+      "Bash(python3 -c \"import PyInstaller; print\\(PyInstaller.__version__\\)\")",
+      "Bash(which pyinstaller *)",
+      "Bash(chmod +x build.sh)",
+      "Bash(python3 -m PyInstaller --clean --noconfirm helium-backup.spec)",
+      "Bash(chmod +x ./helium-backup)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "WebSearch"
+    ]
+  }
+}
