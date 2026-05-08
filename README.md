@@ -1,6 +1,6 @@
 # helium-backup
 
-Plattformübergreifendes Backup- & Wiederherstellungswerkzeug für [Helium Browser](https://heliumgb.com)-Sessions (Chromium-basiert).
+Plattformübergreifendes Backup- & Wiederherstellungswerkzeug für [Helium Browser](https://helium.computer) ([GitHub](https://github.com/imputnet/helium))-Sessions (Chromium-basiert).
 
 Unterstützt **macOS**, **Linux** und **Windows**. Bei Verwendung der vorgefertigten Binärdateien ist **keine Python-Installation erforderlich**.
 
